@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Food Menu</title>
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+        }
+
+        /* Direction and alignment */
+        header {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: #b33a00;
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a { color: white; }
+
+        /* Wrapping and spacing */
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        /* Sizing: grow, shrink, basis */
+        .item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            flex: 1 1 220px;
+            max-width: 320px;
+            padding: 20px;
+            border: 1px solid #e0c9b5;
+            border-radius: 10px;
+            background-color: white;
+            text-align: center;
+        }
+
+        .icon { font-size: 60px; }
+
+        /* Pushes the price to the bottom of each card */
+        .price {
+            margin-top: auto;
+            font-weight: bold;
+            color: green;
+        }
+
+        footer {
+            display: flex;
+            justify-content: center;
+            padding: 10px;
+            background-color: #333333;
+            color: white;
+        }
+
+        /* Responsive layout for small screens */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+            }
+            .menu {
+                flex-direction: column;
+                align-items: center;
+            }
+            .item {
+                flex: 0 0 auto;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Campus Cafe</h1>
+        <nav aria-label="Menu categories">
+            <a href="#snacks">Snacks</a>
+            <a href="#meals">Meals</a>
+            <a href="#drinks">Drinks</a>
+        </nav>
+    </header>
+
+    <main class="menu">
+        <article class="item" id="snacks">
+            <div class="icon" aria-hidden="true">🍔</div>
+            <h2>Burger</h2>
+            <p>Veg burger with fresh vegetables and cheese.</p>
+            <p class="price">₹80</p>
+        </article>
+
+        <article class="item">
+            <div class="icon" aria-hidden="true">🍕</div>
+            <h2>Pizza</h2>
+            <p>Cheese pizza with capsicum and onion.</p>
+            <p class="price">₹150</p>
+        </article>
+
+        <article class="item" id="meals">
+            <div class="icon" aria-hidden="true">🍛</div>
+            <h2>Rice Meal</h2>
+            <p>Rice served with curry.</p>
+            <p class="price">₹120</p>
+        </article>
+
+        <article class="item" id="drinks">
+            <div class="icon" aria-hidden="true">☕</div>
+            <h2>Coffee</h2>
+            <p>Hot and freshly made.</p>
+            <p class="price">₹40</p>
+        </article>
+    </main>
+
+    <footer>
+        <small>2026 Campus Cafe</small>
+    </footer>
+
+</body>
+</html>
