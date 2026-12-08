@@ -1,0 +1,9 @@
+Aim: Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+Tools/Technologies: HTML5, CSS3, VS Code, web browser.
+
+Description: A styled, responsive registration form that checks user input before submission.
+
+Concepts Used: required, min, max, email, url, date and number inputs, Flexbox, media query.
+
+How to Run: Save as exp7.html, open it and submit with empty or wrong values to see the validation messages.

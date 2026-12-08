@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration Form</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+}
+
+form{
+    width:95%;
+    max-width:1000px;
+    margin:10px auto;
+    background:#fff;
+    padding:15px;
+    border-radius:8px;
+    box-shadow:0 0 10px lightgray;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+.row{
+    display:flex;
+    gap:10px;
+    margin-bottom:8px;
+}
+
+.col{
+    flex:1;
+}
+
+label{
+    display:block;
+    font-weight:bold;
+    margin-bottom:3px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:5px;
+    border:1px solid #999;
+    border-radius:4px;
+}
+
+fieldset{
+    padding:5px;
+    margin-bottom:8px;
+}
+
+textarea{
+    height:50px;
+}
+
+.buttons{
+    text-align:center;
+    margin-top:10px;
+}
+
+input[type="submit"],
+input[type="reset"]{
+    width:auto;
+    padding:8px 15px;
+    background:#003366;
+    color:white;
+    border:none;
+    margin:5px;
+    cursor:pointer;
+}
+
+@media(max-width:768px){
+    .row{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<form>
+
+<h2>Student Registration Form</h2>
+
+<div class="row">
+    <div class="col">
+        <label>Full Name</label>
+        <input type="text" required>
+    </div>
+
+    <div class="col">
+        <label>Roll Number</label>
+        <input type="text" required>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col">
+        <label>Email</label>
+        <input type="email" required>
+    </div>
+
+    <div class="col">
+        <label>Password</label>
+        <input type="password" required>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col">
+        <label>Mobile Number</label>
+        <input type="tel" required>
+    </div>
+
+    <div class="col">
+        <label>Age</label>
+        <input type="number" min="17" max="30" required>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col">
+        <label>Date of Birth</label>
+        <input type="date" required>
+    </div>
+
+    <div class="col">
+        <label>Course</label>
+        <select required>
+            <option>BE CSE</option>
+            <option>BE ECE</option>
+            <option>BE Mechanical</option>
+        </select>
+    </div>
+</div>
+
+<fieldset>
+    <legend><b>Gender</b></legend>
+    <input type="radio" name="g"> Female
+    <input type="radio" name="g"> Male
+    <input type="radio" name="g"> Other
+</fieldset>
+
+<div class="row">
+    <div class="col">
+        <label>Portfolio Website</label>
+        <input type="url">
+    </div>
+
+    <div class="col">
+        <label>Address</label>
+        <textarea required></textarea>
+    </div>
+</div>
+
+<p>
+<input type="checkbox" required>
+I confirm that the above details are correct.
+</p>
+
+<div class="buttons">
+    <input type="submit" value="Register">
+    <input type="reset" value="Clear">
+</div>
+
+</form>
+
+</body>
+</html>

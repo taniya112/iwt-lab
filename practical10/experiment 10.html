@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accessible student portal with courses, notices, login and feedback.">
+    <title>Accessible Student Portal</title>
+</head>
+<body>
+
+    <p><a href="#main-content">Skip to main content</a></p>
+
+    <header id="top">
+        <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80'><text y='65' font-size='65'>🎓</text></svg>" alt="Student Portal logo: a graduation cap" width="80" height="80">
+        <h1>Student Portal</h1>
+        <p>Your courses, notices and requests in one place</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="#courses">My Courses</a></li>
+            <li><a href="#notices">Notices</a></li>
+            <li><a href="#login">Student Login</a></li>
+            <li><a href="#feedback">Feedback Form</a></li>
+        </ul>
+    </nav>
+    <hr>
+
+    <main id="main-content" tabindex="-1">
+
+        <section id="courses" aria-labelledby="courses-heading" tabindex="-1">
+            <h2 id="courses-heading">My Courses</h2>
+            <table border="1" cellpadding="8">
+                <caption>Courses for the current semester</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Code</th>
+                        <th scope="col">Course</th>
+                        <th scope="col">Credits</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><th scope="row">CS101</th><td>C Programming</td><td>4</td></tr>
+                    <tr><th scope="row">CS102</th><td>Web Technology</td><td>3</td></tr>
+                    <tr><th scope="row">MA101</th><td>Mathematics</td><td>4</td></tr>
+                </tbody>
+            </table>
+            <p><a href="#top">Back to top</a></p>
+        </section>
+        <hr>
+
+        <section id="notices" aria-labelledby="notices-heading" tabindex="-1">
+            <h2 id="notices-heading">Notices</h2>
+            <article>
+                <h3>Assignment Submission</h3>
+                <p>Assignment submission closes on Friday.</p>
+            </article>
+            <article>
+                <h3>Library Timing</h3>
+                <p>The library is open till <time datetime="20:00">8 PM</time>.</p>
+            </article>
+            <details>
+                <summary>How do I contact the office?</summary>
+                <p>Send an email to <a href="mailto:office@example.com">office@example.com</a>.</p>
+            </details>
+            <p><a href="#top">Back to top</a></p>
+        </section>
+        <hr>
+
+        <section id="login" aria-labelledby="login-heading" tabindex="-1">
+            <h2 id="login-heading">Student Login</h2>
+            <p>All login fields are required.</p>
+            <form action="#login-message" method="get">
+                <fieldset>
+                    <legend>Login details</legend>
+                    <p>
+                        <label for="roll">Roll number</label><br>
+                        <input type="text" id="roll" name="roll" autocomplete="username" required>
+                    </p>
+                    <p>
+                        <label for="password">Password</label><br>
+                        <input type="password" id="password" autocomplete="current-password" minlength="6" aria-describedby="password-help" required><br>
+                        <small id="password-help">Use at least 6 characters.</small>
+                    </p>
+                    <button type="submit">Login</button>
+                    <button type="reset">Clear login form</button>
+                </fieldset>
+            </form>
+            <p id="login-message" role="note" tabindex="-1">Login messages: this is a demo, so no account is checked.</p>
+            <p><a href="#top">Back to top</a></p>
+        </section>
+        <hr>
+
+        <section id="feedback" aria-labelledby="feedback-heading" tabindex="-1">
+            <h2 id="feedback-heading">Feedback Form</h2>
+            <p>Fields marked "required" must be filled in.</p>
+            <form action="#feedback-message" method="get">
+                <fieldset>
+                    <legend>Your details</legend>
+                    <p>
+                        <label for="name">Full name (required)</label><br>
+                        <input type="text" id="name" name="name" autocomplete="name" required>
+                    </p>
+                    <p>
+                        <label for="email">Email address (required)</label><br>
+                        <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-help" required><br>
+                        <small id="email-help">Example: student@example.com</small>
+                    </p>
+                </fieldset>
+                <fieldset>
+                    <legend>How was your experience? (required)</legend>
+                    <input type="radio" id="good" name="rating" value="good" required>
+                    <label for="good">Good</label>
+                    <input type="radio" id="average" name="rating" value="average">
+                    <label for="average">Average</label>
+                    <input type="radio" id="poor" name="rating" value="poor">
+                    <label for="poor">Poor</label>
+                </fieldset>
+                <p>
+                    <label for="message">Your message (required)</label><br>
+                    <textarea id="message" name="message" rows="4" cols="35" required></textarea>
+                </p>
+                <button type="submit">Send feedback</button>
+                <button type="reset">Clear feedback form</button>
+            </form>
+            <p id="feedback-message" role="note" tabindex="-1">Feedback messages: this demo form does not store your response.</p>
+            <p><a href="#top">Back to top</a></p>
+        </section>
+    </main>
+
+   
+
+</body>
+</html>
