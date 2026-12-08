@@ -1,0 +1,9 @@
+Aim: A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+Tools/Technologies: HTML5, CSS3, Developer Tools, W3C HTML and CSS validators.
+
+Description: A college event page is inspected for alignment, link, HTML and CSS errors, which are then corrected.
+
+Concepts Used: Debugging, element inspection, validation, Grid, Flexbox, media query.
+
+How to Run: Save as exp20.html, open it, inspect with F12 and check the code on validator.w3.org and jigsaw.w3.org/css-validator.

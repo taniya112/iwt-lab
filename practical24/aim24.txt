@@ -1,0 +1,9 @@
+Aim: Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+Tools/Technologies: HTML5, CSS3, GitHub Pages, Developer Tools, web browser.
+
+Description: A college event website with project features and a testing and deployment report.
+
+Concepts Used: Semantic HTML, Flexbox, tables, media queries, testing, deployment.
+
+How to Run: Save as index.html, open it to test, then upload it to GitHub and enable GitHub Pages.
