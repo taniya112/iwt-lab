@@ -1,0 +1,9 @@
+Aim: Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Tools/Technologies: HTML5, CSS3, web browser.
+
+Description: Three cards showing products and services with a price and button.
+
+Concepts Used: CSS box model, margin, padding, border, background, width, height, box-sizing, hover.
+
+How to Run: Save as exp13.html, open it and hover over the buttons.

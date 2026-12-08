@@ -1,0 +1,9 @@
+Aim: Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+Tools/Technologies: HTML5, CSS3, web browser.
+
+Description: A college club page with a floating image, animated button, moving cards and a loader.
+
+Concepts Used: transform, transition, @keyframes, animation, hover, reduced-motion media query.
+
+How to Run: Save as exp17.html, open it and hover over the links, cards and button.

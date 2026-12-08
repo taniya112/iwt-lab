@@ -1,0 +1,9 @@
+Aim: Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+Tools/Technologies: HTML5, CSS3, web browser.
+
+Description: A student profile page showing how different CSS selectors apply and which rule wins.
+
+Concepts Used: Element, class, ID, attribute and combined selectors, specificity, inheritance.
+
+How to Run: Save as exp12.html, open it and observe the colors. Use F12 to inspect the applied rules.

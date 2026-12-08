@@ -1,0 +1,9 @@
+Aim: Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+Tools/Technologies: HTML5, Bootstrap 5, web browser, Internet connection.
+
+Description: A responsive college portal layout built with Bootstrap.
+
+Concepts Used: container, row, columns, breakpoints, cards, spacing, color and text utilities.
+
+How to Run: Save as exp18.html, open it with the Internet on and resize the window.

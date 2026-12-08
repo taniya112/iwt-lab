@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap Grid Layout</title>
+
+    <!-- Bootstrap CSS from CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <header class="bg-primary text-white text-center p-4">
+        <h1 class="fw-bold mb-1">College Web Portal</h1>
+        <p class="lead mb-0">Layout using the Bootstrap Grid System</p>
+    </header>
+
+    <nav class="bg-dark py-2" aria-label="Main navigation">
+        <div class="d-flex flex-column flex-sm-row justify-content-center align-items-center gap-3">
+            <a href="#courses" class="text-white text-decoration-none">Courses</a>
+            <a href="#about" class="text-white text-decoration-none">About</a>
+            <a href="#notices" class="text-white text-decoration-none">Notices</a>
+        </div>
+    </nav>
+
+    <main class="container my-4">
+
+        <!-- Three columns: 12 on mobile, 6 on tablet, 4 on desktop -->
+        <section id="courses" class="row g-3">
+            <h2 class="col-12 text-center">Our Courses</h2>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card h-100 shadow-sm">
+                    <div class="card-body text-center">
+                        <h3 class="card-title h5">C Programming</h3>
+                        <p class="card-text text-muted">Learn the basics of programming.</p>
+                        <a href="#about" class="btn btn-primary">View</a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <article class="card h-100 shadow-sm">
+                    <div class="card-body text-center">
+                        <h3 class="card-title h5">Web Technology</h3>
+                        <p class="card-text text-muted">Build webpages with HTML and CSS.</p>
+                        <a href="#about" class="btn btn-success">View</a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12 col-md-12 col-lg-4">
+                <article class="card h-100 shadow-sm">
+                    <div class="card-body text-center">
+                        <h3 class="card-title h5">Mathematics</h3>
+                        <p class="card-text text-muted">Study linear algebra and calculus.</p>
+                        <a href="#about" class="btn btn-warning">View</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Two columns: 8 + 4 -->
+        <div class="row g-3 mt-3">
+            <section id="about" class="col-md-8">
+                <div class="bg-white border rounded p-3 h-100">
+                    <h2 class="h4 text-primary">About Us</h2>
+                    <p class="mb-0">Our college provides classroom learning, laboratory practice and student activities.</p>
+                </div>
+            </section>
+
+            <aside id="notices" class="col-md-4">
+                <div class="bg-white border rounded p-3 h-100">
+                    <h2 class="h4 text-danger">Notices</h2>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">Exam schedule released</li>
+                        <li class="list-group-item">Library hours extended</li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 mt-4">
+        <small>2026 College Web Portal</small>
+    </footer>
+
+</body>
+</html>

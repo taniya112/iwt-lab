@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animations Website</title>
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f2f4f8;
+        }
+
+        header {
+            padding: 20px;
+            background-color: #222a68;
+            color: white;
+        }
+
+        /* Keyframe animations */
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-40px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50%      { transform: translateY(-15px); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50%      { transform: scale(1.08); }
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        header h1 { animation: slideDown 1s ease-out; }
+
+        nav a {
+            display: inline-block;
+            margin: 0 10px;
+            color: white;
+            transition: color 0.3s, transform 0.3s;
+        }
+
+        nav a:hover { color: gold; transform: translateY(-3px); }
+
+        /* Image */
+        .hero {
+            width: 150px;
+            height: 150px;
+            margin-top: 30px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        /* Cards */
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            width: 220px;
+            padding: 20px;
+            border-radius: 10px;
+            background-color: white;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .icon {
+            display: inline-block;
+            font-size: 50px;
+            transition: transform 0.5s;
+        }
+
+        .card:hover .icon { transform: rotate(15deg) skew(5deg); }
+
+        /* Button */
+        button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            background-color: #e63946;
+            color: white;
+            cursor: pointer;
+            animation: pulse 2s infinite;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #1d3557;
+            animation-play-state: paused;
+        }
+
+        /* Loading spinner */
+        .loader {
+            width: 40px;
+            height: 40px;
+            margin: 25px auto;
+            border: 5px solid #cccccc;
+            border-top-color: #222a68;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        /* Accessibility: reduce motion if the user prefers */
+        @media (prefers-reduced-motion: reduce) {
+            * { animation: none !important; transition: none !important; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Creative College Club</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#activities">Activities</a>
+            <a href="#join">Join</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <img class="hero" src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='150' height='150'><circle cx='75' cy='75' r='72' fill='%23ffd166'/><text x='75' y='100' font-size='70' text-anchor='middle'>🚀</text></svg>" alt="Rocket illustration">
+            <h2>Learn, Create and Grow</h2>
+        </section>
+
+        <section id="activities" class="cards">
+            <article class="card">
+                <span class="icon" aria-hidden="true">💻</span>
+                <h3>Coding</h3>
+                <p>Practise programming together.</p>
+            </article>
+            <article class="card">
+                <span class="icon" aria-hidden="true">🎨</span>
+                <h3>Design</h3>
+                <p>Create posters and webpages.</p>
+            </article>
+            <article class="card">
+                <span class="icon" aria-hidden="true">🎵</span>
+                <h3>Music</h3>
+                <p>Perform at college events.</p>
+            </article>
+        </section>
+
+        <section id="join">
+            <button type="button">Join Now</button>
+            <div class="loader" aria-hidden="true"></div>
+        </section>
+    </main>
+
+</body>
+</html>
