@@ -1,0 +1,9 @@
+Aim: Build a department webpage using semantic HTML5 elements such as header, nav, section, article, aside, and footer.
+
+Tools/Technologies: HTML5, CSS3, VS Code, web browser.
+
+Description: A Computer Science department page with navigation, academic programs and announcements.
+
+Concepts Used: Semantic elements, internal CSS, internal page links, box styling.
+
+How to Run: Save as exp3.html and open it in a browser. Click the navigation links to check them.

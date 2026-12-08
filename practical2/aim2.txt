@@ -1,0 +1,9 @@
+Aim: Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Tools/Technologies: HTML5, VS Code or Notepad, web browser.
+
+Description: A personal profile page with About Me, My Skills and Connect With Me sections.
+
+Concepts Used: DOCTYPE, head and body, headings, paragraphs, strong and em, lists, hyperlinks, header, main, section, footer.
+
+How to Run: Type the code in VS Code or Notepad. Save the file as exp2.html. Double-click the file to open it in a browser

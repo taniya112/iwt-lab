@@ -1,0 +1,9 @@
+Aim: Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+Tools/Technologies: HTML5, CSS3, image, MP3 and MP4 files, web browser.
+
+Description: A college fest page with an event poster, theme song and event video.
+
+Concepts Used: img, figure, figcaption, audio, video, source, controls, alt, preload.
+
+How to Run: Keep the media files in the same folder as the HTML file and use their file names in src. Save as exp5.html, open it and play the audio and video.

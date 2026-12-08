@@ -1,0 +1,9 @@
+Aim: Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Tools/Technologies: HTML5, CSS3, VS Code, web browser.
+
+Description: A course page showing navigation links, the syllabus and grading criteria.
+
+Concepts Used: Ordered, unordered and nested lists, table, thead, tbody, anchor links.
+
+How to Run: Save as exp4.html, open it in a browser and test the links.
